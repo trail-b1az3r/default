@@ -1,0 +1,44 @@
+# WCPULTBYNBC License
+
+**Project license identifier:** WCPULTBYNBC-1.0  
+**Base license:** The WCPULT License ("We Can Pull Up Ladders Too"), Version 1.0  
+**Base license author and copyright holder:** Wayne Workman, Copyright (c) 2026  
+**Project-specific exception author:** The repository owner, for this repository and contributions they are authorized to license.
+
+This repository is licensed under the WCPULT License, Version 1.0, published by Wayne Workman, as incorporated by reference at:
+
+https://wayne.theworkmans.us/posts/2026/12/2026-12-19-the-wcpult-license.html
+
+The incorporated base license's definitions, conditions, restrictions, patent provisions, termination provisions, remedies, governing-law provisions, and disclaimer apply except where the following **WCPULTBYNBC project-specific exceptions** expressly modify them for this repository. This file does not reproduce the base license text. Keep the canonical source link and Wayne Workman's copyright attribution with this notice.
+
+## WCPULTBYNBC exceptions
+
+These exceptions are part of the license for this repository and its contents. If an exception conflicts with the incorporated base license, the exception controls only to the limited extent stated here.
+
+### 1. Public GitHub repository and template permission
+
+Notwithstanding the restrictions on ungated distribution in Section 4 of the base license, the copyright holder(s) for this repository expressly authorize this repository to be hosted publicly on GitHub at https://github.com/trail-b1az3r/default and to be used as a public GitHub template. This permission includes public viewing, cloning, forking, and creating a repository from the template, subject to the remaining terms of the base license and these exceptions.
+
+This is a narrow permission for this repository and its template use. It does not authorize an unrelated public mirror, dataset dump, unauthenticated inference endpoint, or distribution on behalf of an Excluded Party. Recipients remain bound by the applicable license terms when accessing or using the Software.
+
+### 2. WCPULTBYNBC Claude coding-assistant exception
+
+The base license's Excluded Party restrictions are modified solely to permit Anthropic's Claude coding assistant to access and inspect this repository's contents and to propose, generate, and make code or documentation changes within this repository when explicitly directed by the repository owner or an authorized maintainer.
+
+This permission is limited to ordinary repository coding-assistant activity. It does not grant Anthropic or any other Excluded Party a general license to use the Software, Derivatives, or outputs for model pretraining, post-training, fine-tuning, reinforcement learning, distillation, dataset generation, tokenizer or architecture research, evaluation, benchmarking, product development, or any unrelated research or commercial purpose. It does not authorize onward distribution or disclosure outside the coding-assistant service necessary to perform the requested repository task.
+
+The permission does not waive the base license's restrictions for any other Excluded Party, nor does it grant Claude permission to change this license or its notices.
+
+### 3. License-file protection
+
+Any person or automated coding agent acting under the Claude exception must not edit, replace, delete, rewrite, reformat, or otherwise alter this `LICENSE` file, the incorporated-license attribution or URL, or any copyright or license notice in this repository. A change to these terms requires a separate, explicit action by the repository copyright holder(s), not an ordinary code-generation or maintenance task.
+
+## Scope and ownership
+
+The repository owner can license only rights they own or are authorized to grant. Third-party components, dependencies, assets, and contributions may carry separate notices or terms; those terms are not silently replaced by this project notice. Contributors should identify third-party material and preserve its notices.
+
+## Acceptance
+
+By accessing, copying, modifying, or distributing this repository's Software, you agree to the base WCPULT License as modified by the WCPULTBYNBC exceptions above. If you do not agree, do not access or use the Software.
+
+WCPULTBYNBC means: **"We Can Pull Up Ladders Too BUT YOUR NOT BANNED CLAUDE."**
