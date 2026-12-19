@@ -1,0 +1,35 @@
+name: SHA-256 utility
+
+on:
+  push:
+    paths:
+      - "tools/sha256.py"
+      - ".github/workflows/sha256-tool.yml"
+  pull_request:
+    paths:
+      - "tools/sha256.py"
+      - ".github/workflows/sha256-tool.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Python syntax
+        run: python3 -m py_compile tools/sha256.py
+      - name: Test hash and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf 'WCPULTBYNBC test\n' > sample.txt
+          python3 tools/sha256.py hash sample.txt --output SHA256SUMS
+          python3 tools/sha256.py verify SHA256SUMS
+          printf 'tampered\n' > sample.txt
+          if python3 tools/sha256.py verify SHA256SUMS; then
+            echo "Expected checksum verification to fail after tampering" >&2
+            exit 1
+          fi
